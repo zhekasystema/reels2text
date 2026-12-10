@@ -1,0 +1,3 @@
+#!/bin/zsh
+# Быстрый запуск: скопируй ссылку на рилс и набери r2t  (результат: ~/Documents/Reels-тексты)
+exec python3 "$(dirname "$0")/reels2text.py" --clipboard "$@"
